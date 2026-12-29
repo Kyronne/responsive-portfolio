@@ -1,26 +1,23 @@
-import React from 'react'
-import { motion } from "framer-motion"
+import React from "react";
+import { motion } from "framer-motion";
 
-type Props = {}
-
-function BackgroundCircles({}: Props) {
-  return ( <motion.div
-      initial={{
-        opacity: 0,
-      }} 
+function BackgroundCircles() {
+  return (
+    <motion.div
+      initial={{ opacity: 0 }}
       animate={{
-        scale: [1,1],
-        opacity: [1, 0.6], 
+        scale: [0.95, 1],
+        opacity: [0.4, 1],
       }}
-      transition={{
-        duration: 2.5,
-      }}
-    className="relative flex justify-center items-center"
+      transition={{ duration: 1.5 }}
+      className="pointer-events-none absolute inset-0 flex justify-center items-center"
     >
-      <div className=" absolute border rounded-full border-teal-300 h-[650px] w-[650px] mt-52 animate-ping"/>
-      <div className=" absolute border rounded-full border-gray-500 opacity-25 h-[650px] w-[650px] mt-52 animate-pulse"/>
+      <div className="absolute border rounded-full border-teal-400/25 h-[260px] w-[260px] animate-ping" />
+      <div className="absolute border rounded-full border-slate-300/40 h-[360px] w-[360px]" />
+      <div className="absolute border rounded-full border-teal-400/20 h-[500px] w-[500px] animate-pulse" />
+      <div className="absolute border rounded-full border-slate-300/35 h-[640px] w-[640px]" />
     </motion.div>
   );
-} 
+}
 
 export default BackgroundCircles;

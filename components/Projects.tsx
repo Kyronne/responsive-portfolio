@@ -9,76 +9,92 @@ type Props = {
 function Projects({ projects }: Props) {
   return (
     <motion.div
-      className="h-fit min-h-screen lg:h-max relative flex flex-col overflow-hidden lg:overflow-auto text-left md:flex-row max-w-full justify-evenly mx-auto items-center z-0"
-      initial={{ opacity: 0 }}
-      transition={{ duration: 1.5 }}
-      whileInView={{ opacity: 1 }}
+      initial={{ opacity: 0, y: 20 }}
+      transition={{ duration: 0.8 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      className="relative py-24 overflow-hidden flex flex-col items-center gap-8 z-0"
     >
-      <h3 className="absolute top-0 uppercase tracking-[15px] text-gray-500 text-2xl">
-        Projects
-      </h3>
-      <div className="relative w-full flex overflow-x-scroll overflow-y-hidden snap-x snap-mandatory z-20 pt-24 pb-12 scrollbar scrollbar-thumb-green-500">
-        {projects.map((project, i) => (
-          <div
-            key={project.id}
-            className="w-screen flex-shrink-0 snap-center flex flex-col space-y-5 items-center justify-center p-5 md:p-16"
-          >
-            <motion.img
-              className="max-w-xs sm:max-w-md lg:max-w-xl rounded-lg shadow-lg"
-              initial={{
-                y: -150,
-                opacity: 0,
-              }}
-              transition={{ duration: 1.2 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              src={project.image}
-              alt={`${project.title} preview`}
-            />
-
-            <div className="space-y-6 px-0 md:px-10 max-w-3xl">
-              <h4 className="text-2xl font-semibold text-center">
-                Case Study {i + 1} of {projects.length}:{" "}
-                <a
-                  href={project.linkToBuild}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline decoration-blue-600 hover:text-blue-700"
-                >
-                  {project.title}
-                </a>
-              </h4>
-              <div className="flex items-center space-x-3 justify-center">
-                {project.technologies.map((technology) => (
-                  <img
-                    className="h-8 w-8 object-contain"
-                    key={technology.id}
-                    src={technology.image}
-                    alt={technology.title}
-                    title={technology.title}
-                  />
-                ))}
-              </div>
-              <p className="text-base md:text-lg text-center md:text-left">
-                {project.summary}
-              </p>
-              {project.repoUrl && project.repoUrl !== project.linkToBuild && (
-                <p className="text-sm text-center">
-                  <a
-                    href={project.repoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline text-gray-700 hover:text-black"
-                  >
-                    View source on GitHub
-                  </a>
-                </p>
-              )}
-            </div>
-          </div>
-        ))}
+      <div className="text-center space-y-2 px-6 z-10">
+        <h3 className="uppercase tracking-[0.45em] text-slate-500 text-xl sm:text-2xl font-medium">
+          Projects
+        </h3>
+        <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
+          Scroll horizontally to explore &rarr;
+        </p>
       </div>
-      <div className="w-full absolute top-[30%] bg-[#D7D1D1] left-0 h-[500px] -skew-y-6 pointer-events-none" />
+
+      <div className="relative w-full flex overflow-x-auto snap-x snap-mandatory z-20 pb-8 px-4 gap-6 scrollbar-thin scrollbar-thumb-teal-500/70 scrollbar-track-slate-200/50">
+        {projects.map((project, i) => {
+          const hasSeparateDemo =
+            project.repoUrl && project.repoUrl !== project.linkToBuild;
+
+          return (
+            <div
+              key={project.id}
+              className="w-full max-w-[92vw] sm:max-w-xl md:max-w-2xl flex-shrink-0 snap-center mx-auto"
+            >
+              <article className="bg-white border border-slate-200 rounded-2xl shadow-md p-6 md:p-8 flex flex-col items-center space-y-5 h-full">
+                <div className="w-full max-w-xl aspect-video overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
+                  <img
+                    className="w-full h-full object-cover"
+                    src={project.image}
+                    alt={`${project.title} preview`}
+                  />
+                </div>
+
+                <div className="space-y-4 w-full text-center">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-teal-600">
+                    Case Study {i + 1} of {projects.length}
+                  </p>
+                  <h4 className="text-2xl font-semibold text-slate-900">
+                    {project.title}
+                  </h4>
+
+                  <div className="flex items-center gap-2.5 justify-center flex-wrap">
+                    {project.technologies.map((technology) => (
+                      <img
+                        className="h-8 w-8 rounded-full bg-slate-50 border border-slate-200 p-1 object-contain"
+                        key={technology.id}
+                        src={technology.image}
+                        alt={technology.title}
+                        title={technology.title}
+                      />
+                    ))}
+                  </div>
+
+                  <p className="text-sm md:text-base leading-relaxed text-slate-600 max-w-lg mx-auto">
+                    {project.summary}
+                  </p>
+
+                  <div className="flex items-center justify-center gap-3 pt-2 flex-wrap">
+                    <a
+                      href={project.linkToBuild}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider bg-teal-600 text-white hover:bg-teal-700 transition-colors shadow-sm"
+                    >
+                      {hasSeparateDemo ? "Live Demo" : "View on GitHub"}
+                    </a>
+                    {hasSeparateDemo && (
+                      <a
+                        href={project.repoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider border border-slate-300 text-slate-700 hover:border-teal-500 hover:text-teal-700 transition-colors"
+                      >
+                        Source Code
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </article>
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="w-full absolute top-[35%] bg-teal-500/10 left-0 h-[380px] -skew-y-3 pointer-events-none" />
     </motion.div>
   );
 }

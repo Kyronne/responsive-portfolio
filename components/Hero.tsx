@@ -1,5 +1,5 @@
 import React from "react";
-import BackgroundSquares from "./BackgroundCircles";
+import BackgroundCircles from "./BackgroundCircles";
 import { Cursor, useTypewriter } from "react-simple-typewriter";
 import Link from "next/link";
 import { PageInfo } from "../typings";
@@ -12,38 +12,38 @@ function Hero({ pageInfo }: Props) {
   const [text] = useTypewriter({
     words: pageInfo.typewriterWords,
     loop: true,
-    delaySpeed: 1500,
+    delaySpeed: 1600,
   });
 
   return (
-    <div className="h-screen flex flex-col space-y-8 items-center justify-center text-center overflow-hidden">
-      <BackgroundSquares />
+    <div className="relative min-h-[calc(100vh-4rem)] flex flex-col space-y-6 items-center justify-center text-center overflow-hidden px-6 py-16">
+      <BackgroundCircles />
       <img
-        className="relative rounded-full h-32 w-32 mx-auto object-cover"
+        className="relative z-10 rounded-full h-36 w-36 mx-auto object-cover ring-4 ring-white shadow-lg"
         src={pageInfo.heroImage}
         alt={`${pageInfo.name} profile picture`}
       />
-      <div className="z-20">
-        <h2 className="text-sm uppercase text-gray-500 tracking-[7px]">
+      <div className="relative z-20 max-w-2xl space-y-4">
+        <h2 className="text-xs sm:text-sm font-semibold uppercase text-teal-600 tracking-[0.35em]">
           {pageInfo.role}
         </h2>
-        <h1 className="text-2xl lg:text-2xl font-semibold px-10">
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-slate-900 min-h-[3.5rem] sm:min-h-[3rem] px-2">
           <span>{text}</span>
-          <Cursor cursorColor="gray" />
+          <Cursor cursorColor="#0d9488" />
         </h1>
 
-        <div className="pt-5">
-          <Link href="#about">
-            <button className="heroButtons">About</button>
+        <div className="flex flex-wrap justify-center gap-2.5 pt-4">
+          <Link href="#about" className="heroButtons">
+            About
           </Link>
-          <Link href="#experience">
-            <button className="heroButtons">Experience</button>
+          <Link href="#experience" className="heroButtons">
+            Experience
           </Link>
-          <Link href="#skills">
-            <button className="heroButtons">Skills</button>
+          <Link href="#skills" className="heroButtons">
+            Skills
           </Link>
-          <Link href="#projects">
-            <button className="heroButtons">Projects</button>
+          <Link href="#projects" className="heroButtons">
+            Projects
           </Link>
         </div>
       </div>

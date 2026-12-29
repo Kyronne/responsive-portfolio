@@ -10,25 +10,28 @@ type Props = {
 function Skills({ skills }: Props) {
   return (
     <motion.div
-      initial={{ opacity: 0 }}
-      transition={{ duration: 1.5 }}
-      whileInView={{ opacity: 1 }}
-      className="flex relative flex-col text-center md:text-left xl:flex-row max-w-full xl:px-10 h-auto min-h-screen overflow-auto justify-center mx-auto xl:space-y-0 items-center"
+      initial={{ opacity: 0, y: 20 }}
+      transition={{ duration: 0.8 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      className="py-24 px-6 max-w-5xl mx-auto flex flex-col items-center gap-10"
     >
-      <h3 className="absolute top-0 uppercase tracking-[15px] text-gray-500 text-2xl">
-        Skills
-      </h3>
-      <h3 className="absolute top-8 uppercase tracking-[3px] text-gray-500 text-sm">
-        Hover over a skill for current proficiency.
-      </h3>
+      <div className="text-center space-y-2">
+        <h3 className="uppercase tracking-[0.45em] text-slate-500 text-xl sm:text-2xl font-medium">
+          Skills
+        </h3>
+        <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
+          Hover over a skill for proficiency
+        </p>
+      </div>
 
-      <div className="absolute top-24 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 max-w-screen">
-        {skills.slice(0, Math.ceil(skills.length / 2)).map((skill) => (
-          <Skill key={skill.id} skill={skill} />
-        ))}
-
-        {skills.slice(Math.ceil(skills.length / 2)).map((skill) => (
-          <Skill key={skill.id} skill={skill} directionLeft />
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 sm:gap-8 w-full max-w-3xl justify-items-center">
+        {skills.map((skill, index) => (
+          <Skill
+            key={skill.id}
+            skill={skill}
+            directionLeft={index >= Math.ceil(skills.length / 2)}
+          />
         ))}
       </div>
     </motion.div>

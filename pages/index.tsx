@@ -17,36 +17,42 @@ import {
 
 const Home: NextPage = () => {
   return (
-    <div className="bg-[#f5F5f5] h-screen snap-y p-2 snap-proximity overflow-y-scroll overflow-x-hidden z-0 scrollbar scrollbar-thumb-green-500">
+    <div className="bg-slate-50 text-slate-900 h-screen overflow-y-scroll overflow-x-hidden scroll-smooth z-0 scrollbar-thin scrollbar-thumb-teal-500/70 scrollbar-track-slate-200/50">
       <Head>
         <title>Kyronne&apos;s Portfolio</title>
+        <meta
+          name="description"
+          content="Developer and data analyst portfolio for Kyronne."
+        />
       </Head>
 
-      <Header socials={socials} />
+      <Header socials={socials} linkedinUrl={pageInfo.linkedin} />
 
-      <section id="hero">
-        <Hero pageInfo={pageInfo} />
-      </section>
+      <main>
+        <section id="hero">
+          <Hero pageInfo={pageInfo} />
+        </section>
 
-      <section id="about">
-        <About pageInfo={pageInfo} />
-      </section>
+        <section id="about">
+          <About pageInfo={pageInfo} />
+        </section>
 
-      <section id="experience">
-        <WorkExperience experiences={experiences} />
-      </section>
+        <section id="experience">
+          <WorkExperience experiences={experiences} />
+        </section>
 
-      <section id="skills">
-        <Skills skills={skills} />
-      </section>
+        <section id="skills">
+          <Skills skills={skills} />
+        </section>
 
-      <section id="projects" className="lg:snap-center">
-        <Projects projects={projects} />
-      </section>
+        <section id="projects">
+          <Projects projects={projects} />
+        </section>
 
-      <section id="contact">
-        <ContactMe pageInfo={pageInfo} />
-      </section>
+        <section id="contact">
+          <ContactMe pageInfo={pageInfo} />
+        </section>
+      </main>
     </div>
   );
 };

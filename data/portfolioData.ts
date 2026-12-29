@@ -24,11 +24,6 @@ export const socials: Social[] = [
     url: "https://www.github.com/Kyronne",
   },
   {
-    id: "linkedin",
-    title: "LinkedIn",
-    url: "https://www.linkedin.com/in/kyronne",
-  },
-  {
     id: "twitter",
     title: "Twitter",
     url: "https://twitter.com/kyronne",
@@ -242,7 +237,7 @@ export const projects: Project[] = [
   {
     id: "openai-wellbeing-assistant",
     title: "OpenAI Wellbeing Assistant",
-    image: "/AI Wellbeing Assistant Preview.png",
+    image: "/AI%20Wellbeing%20Assistant%20Preview.png",
     linkToBuild: "https://open-ai-assistant.vercel.app/",
     repoUrl: "https://github.com/Kyronne/OpenAI-Assistant",
     summary:
