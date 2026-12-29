@@ -6,7 +6,7 @@ export const pageInfo: PageInfo = {
   heroImage: "/images/hero.png",
   profilePic: "/images/profile.jpg",
   address: "London",
-  email: "contact@kyronne.com",
+  linkedin: "https://www.linkedin.com/in/kyronne",
   calendly: "https://calendly.com/kyronne",
   typewriterWords: [
     "Hi, my name is Kyronne, but you can call me Ky 👋",

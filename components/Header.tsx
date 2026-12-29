@@ -54,10 +54,12 @@ function Header({ socials }: Props) {
       >
         <SocialIcon
           className="cursor-pointer"
-          network="email"
+          network="linkedin"
           fgColor="gray"
           bgColor="transparent"
-          url="#contact"
+          url="https://www.linkedin.com/in/kyronne"
+          target="_blank"
+          rel="noopener noreferrer"
         />
         <p className="uppercase hidden md:inline-flex text-sm text-gray-400">
           <a href="#contact">Get in Touch</a>

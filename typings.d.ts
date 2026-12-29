@@ -4,7 +4,7 @@ export interface PageInfo {
   heroImage: string;
   profilePic: string;
   backgroundInformation: string;
-  email: string;
+  linkedin: string;
   address: string;
   calendly: string;
   typewriterWords: string[];

@@ -2,7 +2,7 @@ import React from "react";
 import {
   CalendarDaysIcon,
   MapPinIcon,
-  EnvelopeIcon,
+  ChatBubbleLeftRightIcon,
 } from "@heroicons/react/24/solid";
 import { PageInfo } from "../typings";
 
@@ -23,9 +23,16 @@ function ContactMe({ pageInfo }: Props) {
 
         <div className="space-y-10">
           <div className="flex items-center space-x-5 justify-center">
-            <EnvelopeIcon className="text-[#D7D1D1] h-7 w-7 animate-pulse" />
+            <ChatBubbleLeftRightIcon className="text-[#D7D1D1] h-7 w-7 animate-pulse" />
             <p className="text-xl">
-              <a href={`mailto:${pageInfo.email}`}>{pageInfo.email}</a>
+              <a
+                href={pageInfo.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-blue-600 hover:text-blue-700"
+              >
+                Connect or message me on LinkedIn
+              </a>
             </p>
           </div>
           <div className="flex items-center space-x-5 justify-center">
