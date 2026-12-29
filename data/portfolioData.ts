@@ -2,7 +2,7 @@ import { Experience, PageInfo, Project, Skill, Social } from "../typings";
 
 export const pageInfo: PageInfo = {
   name: "Kyronne",
-  role: "Programmes Manager & Full Stack Developer",
+  role: "Developer",
   heroImage: "/images/hero.png",
   profilePic: "/images/profile.jpg",
   address: "London",
@@ -10,11 +10,11 @@ export const pageInfo: PageInfo = {
   calendly: "https://calendly.com/kyronne",
   typewriterWords: [
     "Hi, my name is Kyronne, but you can call me Ky 👋",
-    "Programmes Manager, Developer & Data Analyst.",
-    "Passionate about education, tech & community.",
+    "Developer & Data Analyst.",
+    "Building user-centred web apps & data tools.",
   ],
   backgroundInformation:
-    "Accomplished higher education programmes officer and full stack developer with broad expertise spanning programme administration, data analysis, and software delivery. I have managed strategic projects with leading academic institutions including King's College London, UCL, and LSE, alongside global brands such as ASOS, Amazon, The Savoy, and Engie, as well as public and third-sector organisations including TfL, The Prince's Trust, NCS, and DWP. Skilled in SQL, Power BI, Azure, Snowflake, React, Next.js, and Python, with certifications in Agile Fundamentals, DevOps Fundamentals, I.T. Systems and Principles, and Designing for a Diverse & Inclusive Future. Passionate about building user-centred web applications, fostering cross-team collaboration, and delivering programmes that genuinely serve learners and communities.",
+    "Developer and data analyst working with TypeScript, React, Next.js, Python, SQL, Power BI, Azure, and Snowflake, backed by Agile and DevOps fundamentals. I pair hands-on engineering and data pipeline experience with a background delivering programmes across higher education (King's College London, LSE, and UCL) and public/third-sector organisations. Focused on building clean, user-centred web apps and data tools that solve real problems for learners and teams.",
 };
 
 export const socials: Social[] = [
@@ -247,22 +247,6 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/Kyronne/OpenAI-Assistant",
     summary:
       "A responsive web app powered by the OpenAI GPT-3 API that responds to user questions with practical, actionable wellbeing advice.",
-    technologies: [
-      skillMap.nextjs,
-      skillMap.react,
-      skillMap.javascript,
-      skillMap.html,
-      skillMap.css,
-    ],
-  },
-  {
-    id: "textmate-ai",
-    title: "TextMateAI",
-    image: "/projects/textmate-ai.svg",
-    linkToBuild: "https://text-mate-ai.vercel.app",
-    repoUrl: "https://github.com/Kyronne/TextMateAI",
-    summary:
-      "An interactive AI web application built with Next.js, React, and the OpenAI GPT-3 API that responds to questions in the persona of a celebrity or public figure of your choice.",
     technologies: [
       skillMap.nextjs,
       skillMap.react,
