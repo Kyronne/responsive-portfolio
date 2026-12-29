@@ -1,72 +1,46 @@
-import { Url } from "url";
-
-interface SanityBody {
-    _createdAt: string;
-    _id: string;
-    _rev: string;
-    _updatedAt: string;   
+export interface PageInfo {
+  name: string;
+  role: string;
+  heroImage: string;
+  profilePic: string;
+  backgroundInformation: string;
+  email: string;
+  address: string;
+  calendly: string;
+  typewriterWords: string[];
 }
 
-interface Image {
-    _type: "image"
-    asset: {
-        _ref: string;
-        _type: "reference"
-    }
+export interface Skill {
+  id: string;
+  title: string;
+  image: string;
+  progress: number;
 }
 
-export interface PageInfo extends SanityBody {
-    _type: "pageInfo"
-    address: string;
-    backgroundInformation: string;
-    email: string;
-    calendly: string;
-    role: string;
-    heroImage: Image;
-    name: string;
-    phoneNumber: string;
-    profilePic: Image;
+export interface Project {
+  id: string;
+  title: string;
+  image: string;
+  linkToBuild: string;
+  repoUrl?: string;
+  summary: string;
+  technologies: Skill[];
 }
 
-export interface Technology extends SanityBody {
-    _type: "skill";
-    image: Image;
-    progress: number;
-    title: string;
+export interface Experience {
+  id: string;
+  jobTitle: string;
+  company: string;
+  companyImage: string;
+  dateStarted: string;
+  dateEnded?: string;
+  isCurrentlyWorkingHere: boolean;
+  points: string[];
+  technologies?: Skill[];
 }
 
-export interface Skill extends SanityBody {
-    _type: "skill";
-    image: Image;
-    progress: number;
-    title: string;
+export interface Social {
+  id: string;
+  title: string;
+  url: string;
 }
-
-export interface Project extends SanityBody {
-    Title: string;
-    _type: "project";
-    image: Image;
-    linkToBuild: string;
-    summary: string;
-    technologies: Technology[];
-}
-
-export interface Experience extends SanityBody {
-    _type: "experience";
-    company: string;
-    companyImage: Image;
-    dateStarted: date;
-    dateEnded: date;
-    isCurrentlyWorkingHere: boolean; 
-    jobTitle: string;
-    points: string[];
-    technologies: Technology[];
-}
-
-
-export interface Social extends SanityBody {
-    _type: "social";
-    title: string;
-    url: string;
-} 
-

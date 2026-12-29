@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="100" fill="#0F766E"/>
+  <rect x="14" y="14" width="172" height="172" rx="86" fill="none" stroke="#99F6E4" stroke-opacity="0.35" stroke-width="3"/>
+  <rect x="58" y="96" width="16" height="40" rx="4" fill="#CCFBF1"/>
+  <rect x="84" y="74" width="16" height="62" rx="4" fill="#5EEAD4"/>
+  <rect x="110" y="56" width="16" height="80" rx="4" fill="#FFFFFF"/>
+  <rect x="136" y="84" width="10" height="52" rx="4" fill="#99F6E4"/>
+  <text x="100" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#CCFBF1" letter-spacing="2">DATA</text>
+</svg>

@@ -8,6 +8,4 @@ npm run dev
 yarn dev
 ```
 
-Created using Typescript, Next.Js, TailwindCSS packages included are Frame Motion, React Social Icons and React Simple Typewriter. Sanity is used for the backend, with a cms used to change data on the site such as projects, social media accounts, etc.
-
-Will be developing and expanding upon this over time as I learn more thoughout my developer journey. 
+Built with TypeScript, Next.js, Tailwind CSS, Framer Motion, React Social Icons, and React Simple Typewriter. All portfolio content (bio, experience, skills, projects, and socials) is stored locally in `data/portfolioData.ts` so the site deploys cleanly with zero external CMS or API configuration required.

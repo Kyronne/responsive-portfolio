@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="100" fill="#C8102E"/>
+  <rect x="14" y="14" width="172" height="172" rx="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="3"/>
+  <text x="100" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#FFFFFF" letter-spacing="4">LSE</text>
+  <text x="100" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FEE2E2" letter-spacing="2">LONDON</text>
+</svg>
