@@ -237,7 +237,7 @@ export const projects: Project[] = [
   {
     id: "openai-wellbeing-assistant",
     title: "OpenAI Wellbeing Assistant",
-    image: "/AI%20Wellbeing%20Assistant%20Preview.png",
+    image: "/projects/openai-wellbeing-assistant.png",
     linkToBuild: "https://open-ai-assistant.vercel.app/",
     repoUrl: "https://github.com/Kyronne/OpenAI-Assistant",
     summary:

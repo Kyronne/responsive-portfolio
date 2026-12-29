@@ -12,8 +12,8 @@
   <text x="92" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#99F6E4" letter-spacing="2">CHROMIUM EXTENSION</text>
   <text x="92" y="206" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">OpenAI</text>
   <text x="92" y="248" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Wellbeing</text>
-  <text x="92" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#CCFBF1">Chrome &bull; Edge &bull; Brave &bull; Opera</text>
-  <text x="92" y="324" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#99F6E4">HTML &bull; CSS &bull; JavaScript &bull; OpenAI API</text>
+  <text x="92" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#CCFBF1">Chrome &#8226; Edge &#8226; Brave &#8226; Opera</text>
+  <text x="92" y="324" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#99F6E4">HTML &#8226; CSS &#8226; JavaScript &#8226; OpenAI API</text>
   <rect x="434" y="62" width="302" height="326" rx="18" fill="#FFFFFF"/>
   <rect x="434" y="62" width="302" height="58" rx="18" fill="#0F766E"/>
   <rect x="434" y="102" width="302" height="18" fill="#0F766E"/>
